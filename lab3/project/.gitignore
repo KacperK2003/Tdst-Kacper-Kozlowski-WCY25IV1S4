@@ -1,0 +1,23 @@
+# Środowisko wirtualne Pythona
+.venv/
+venv/
+env/
+
+# Pliki skompilowane i cache Pythona
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache testów i narzędzi
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tymczasowe katalogi weryfikacyjne
+_verify_run/
+
+# Pliki systemowe i IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
